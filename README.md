@@ -16,7 +16,6 @@ A machine learning-based weather prediction system that predicts weather conditi
 - NumPy
 - Scikit-learn
 - Matplotlib
-- Jupyter Notebook
 
 ## Project Structure
 Weather-Prediction-System/
